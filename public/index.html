@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Naming Assistant Chat Bot</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Naming Assistant Chat Bot</h1>
+      <p class="subtext">Provide your organization naming standards, then validate and get suggestions.</p>
+
+      <label for="orgStandard">Organization Naming Standard</label>
+      <textarea id="orgStandard" rows="6" placeholder="Example: variables in camelCase, classes in PascalCase, max 30 chars, avoid abbreviations..."></textarea>
+
+      <label for="context">Project Context (optional)</label>
+      <input id="context" type="text" placeholder="Example: e-commerce billing microservice" />
+
+      <label for="candidateNames">Candidate Names (one per line)</label>
+      <textarea id="candidateNames" rows="8" placeholder="orderProcessor\ninvoiceGenerator\n..."></textarea>
+
+      <button id="reviewBtn">Review Naming</button>
+
+      <section id="output" class="output hidden"></section>
+    </main>
+
+    <script src="/main.js" type="module"></script>
+  </body>
+</html>
